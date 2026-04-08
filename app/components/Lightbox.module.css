@@ -1,0 +1,85 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.overlay:focus {
+  outline: none;
+}
+
+.lightboxContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 1100px;
+  padding: 40px;
+  position: relative;
+}
+
+.closeButton {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  font-size: 44px;
+  color: #901c1c;
+  padding: 8px;
+}
+
+.closeButton:focus-visible {
+  outline: 3px solid #d3573c;
+  outline-offset: 2px;
+}
+
+.prevButton,
+.nextButton {
+  font-size: 72px;
+  color: #901c1c;
+  padding: 8px;
+  flex-shrink: 0;
+  line-height: 1;
+}
+
+.prevButton:disabled,
+.nextButton:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.prevButton:focus-visible,
+.nextButton:focus-visible {
+  outline: 3px solid #d3573c;
+  outline-offset: 2px;
+}
+
+.mediaContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 800px;
+  width: 100%;
+}
+
+.media {
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+  border-radius: 5px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  color: #d3573c;
+  font-size: 18px;
+  margin-top: 12px;
+  align-self: flex-start;
+}

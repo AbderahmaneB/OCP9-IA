@@ -1,0 +1,60 @@
+.card {
+  display: flex;
+  flex-direction: column;
+}
+
+.mediaButton {
+  width: 100%;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.mediaButton:focus-visible {
+  outline: 3px solid #901c1c;
+  outline-offset: 3px;
+}
+
+.media {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.cardInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.mediaTitle {
+  font-size: 14px;
+  font-weight: 400;
+  color: #901c1c;
+}
+
+.likeButton {
+  font-size: 14px;
+  font-weight: 500;
+  color: #901c1c;
+  padding: 4px 8px;
+  border-radius: 3px;
+}
+
+.likeButton:focus-visible {
+  outline: 2px solid #901c1c;
+  outline-offset: 2px;
+}
+
+.likeButton:hover {
+  color: #d3573c;
+}
+
+.heart {
+  color: #901c1c;
+}

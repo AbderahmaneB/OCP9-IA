@@ -1,0 +1,52 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+}
+
+.cardLink {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  border-radius: 5px;
+  padding: 10px;
+}
+
+.cardLink:focus-visible {
+  outline: 3px solid #901c1c;
+  outline-offset: 4px;
+}
+
+.portrait {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.name {
+  font-size: 36px;
+  font-weight: 400;
+  color: #d3573c;
+}
+
+.location {
+  font-size: 15px;
+  font-weight: 500;
+  color: #901c1c;
+}
+
+.tagline {
+  font-size: 14px;
+  font-style: italic;
+  color: #525252;
+}
+
+.price {
+  font-size: 14px;
+  font-weight: 700;
+  color: #525252;
+}

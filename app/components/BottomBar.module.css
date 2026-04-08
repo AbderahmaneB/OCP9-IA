@@ -1,0 +1,23 @@
+.bottomBar {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background-color: #db8876;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  padding: 14px 30px;
+  border-radius: 5px 0 0 0;
+  z-index: 10;
+}
+
+.likes {
+  font-weight: 700;
+}
+
+.price {
+  font-weight: 700;
+}

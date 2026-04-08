@@ -1,0 +1,12 @@
+.gallery {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 60px 120px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 24px;
+}
