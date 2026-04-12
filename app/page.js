@@ -1,6 +1,6 @@
 import { getAllPhotographers } from "./lib/prisma-db";
-import Logo from "./components/Logo";
-import PhotographerCard from "./components/PhotographerCard";
+import Logo from "./components/ui/Logo/Logo";
+import PhotographerCard from "./components/ui/PhotographerCard/PhotographerCard";
 import styles from "./page.module.css";
 
 export default async function HomePage() {

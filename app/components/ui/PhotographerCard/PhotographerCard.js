@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { getPortraitPath } from "../lib/utils";
+import { getPortraitPath } from "../../../lib/utils";
 import styles from "./PhotographerCard.module.css";
 
 export default function PhotographerCard({ photographer }) {
@@ -22,7 +22,7 @@ export default function PhotographerCard({ photographer }) {
         {city}, {country}
       </p>
       <p className={styles.tagline}>{tagline}</p>
-      <p className={styles.price}>{price}€/jour</p>
+      <p className={styles.price}>{price}&euro;/jour</p>
     </article>
   );
 }

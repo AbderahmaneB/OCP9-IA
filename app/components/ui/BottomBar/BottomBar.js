@@ -7,9 +7,9 @@ export default function BottomBar({ totalLikes, pricePerDay }) {
     <aside className={styles.bottomBar} aria-label="Informations tarifaires">
       <span className={styles.likes}>
         {totalLikes}{" "}
-        <span aria-hidden="true">♥</span>
+        <span aria-hidden="true">&#9829;</span>
       </span>
-      <span className={styles.price}>{pricePerDay}€ / jour</span>
+      <span className={styles.price}>{pricePerDay}&euro; / jour</span>
     </aside>
   );
 }

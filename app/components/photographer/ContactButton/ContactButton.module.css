@@ -1,0 +1,20 @@
+.contactButton {
+  background-color: #901c1c;
+  color: white;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 15px 30px;
+  border-radius: 5px;
+  transition: background-color 0.2s;
+  justify-self: center;
+}
+
+.contactButton:hover,
+.contactButton:focus-visible {
+  background-color: #d3573c;
+}
+
+.contactButton:focus-visible {
+  outline: 3px solid #901c1c;
+  outline-offset: 3px;
+}

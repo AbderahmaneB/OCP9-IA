@@ -1,7 +1,7 @@
 "use client";
 
-import SortDropdown from "./SortDropdown";
-import MediaCard from "./MediaCard";
+import SortDropdown from "../../ui/SortDropdown/SortDropdown";
+import MediaCard from "../MediaCard/MediaCard";
 import styles from "./MediaGallery.module.css";
 
 export default function MediaGallery({

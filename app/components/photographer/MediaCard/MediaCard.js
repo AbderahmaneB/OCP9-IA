@@ -2,7 +2,7 @@
 
 import { forwardRef } from "react";
 import Image from "next/image";
-import { getMediaPath } from "../lib/utils";
+import { getMediaPath } from "../../../lib/utils";
 import styles from "./MediaCard.module.css";
 
 const MediaCard = forwardRef(function MediaCard(
@@ -44,7 +44,7 @@ const MediaCard = forwardRef(function MediaCard(
         >
           {media.likes}{" "}
           <span className={styles.heart} aria-hidden="true">
-            ♥
+            &#9829;
           </span>
         </button>
       </div>

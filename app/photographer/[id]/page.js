@@ -1,7 +1,8 @@
 import { getPhotographer, getAllMediasForPhotographer } from "../../lib/prisma-db";
 import { notFound } from "next/navigation";
-import Header from "../../components/Header";
-import PhotographerContent from "../../components/PhotographerContent";
+import Header from "../../components/ui/Header/Header";
+import PhotographerInfo from "../../components/photographer/PhotographerInfo/PhotographerInfo";
+import PhotographerContent from "../../components/photographer/PhotographerContent/PhotographerContent";
 
 export default async function PhotographerPage({ params }) {
   const { id } = await params;
@@ -20,7 +21,9 @@ export default async function PhotographerPage({ params }) {
         <PhotographerContent
           photographer={photographer}
           initialMedia={media}
-        />
+        >
+          <PhotographerInfo photographer={photographer} />
+        </PhotographerContent>
       </main>
     </>
   );

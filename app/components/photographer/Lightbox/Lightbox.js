@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, useCallback } from "react";
-import { getMediaPath } from "../lib/utils";
+import { getMediaPath } from "../../../lib/utils";
 import styles from "./Lightbox.module.css";
 
 export default function Lightbox({ media, currentIndex, onClose, onNavigate }) {
@@ -24,7 +24,6 @@ export default function Lightbox({ media, currentIndex, onClose, onNavigate }) {
   }, [currentIndex, media.length, onNavigate]);
 
   useEffect(() => {
-    // Focus sur la modale a l'ouverture
     dialogRef.current?.focus();
 
     function handleKeyDown(e) {
@@ -57,7 +56,7 @@ export default function Lightbox({ media, currentIndex, onClose, onNavigate }) {
           aria-label="Fermer la lightbox"
           className={styles.closeButton}
         >
-          ✕
+          &#10005;
         </button>
 
         <button
@@ -66,7 +65,7 @@ export default function Lightbox({ media, currentIndex, onClose, onNavigate }) {
           className={styles.prevButton}
           disabled={currentIndex === 0}
         >
-          ‹
+          &#8249;
         </button>
 
         <figure className={styles.mediaContainer}>
@@ -93,7 +92,7 @@ export default function Lightbox({ media, currentIndex, onClose, onNavigate }) {
           className={styles.nextButton}
           disabled={currentIndex === media.length - 1}
         >
-          ›
+          &#8250;
         </button>
       </div>
     </div>

@@ -1,0 +1,31 @@
+.info {
+  justify-self: start;
+}
+
+.name {
+  font-size: 44px;
+  font-weight: 400;
+  color: #d3573c;
+  margin-bottom: 6px;
+}
+
+.location {
+  font-size: 24px;
+  font-weight: 500;
+  color: #901c1c;
+  margin-bottom: 6px;
+}
+
+.tagline {
+  font-size: 18px;
+  font-style: italic;
+  color: #525252;
+}
+
+.portrait {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  justify-self: end;
+}

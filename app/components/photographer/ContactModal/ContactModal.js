@@ -7,7 +7,6 @@ export default function ContactModal({ photographerName, onClose }) {
   const dialogRef = useRef(null);
   const firstInputRef = useRef(null);
 
-  // Fonction pour pieger le focus dans la modale
   const trapFocus = useCallback(
     (e) => {
       if (e.key === "Escape") {
@@ -26,13 +25,10 @@ export default function ContactModal({ photographerName, onClose }) {
       const first = focusableElements[0];
       const last = focusableElements[focusableElements.length - 1];
 
-      // Shift+Tab sur le premier element -> aller au dernier
       if (e.shiftKey && document.activeElement === first) {
         e.preventDefault();
         last.focus();
-      }
-      // Tab sur le dernier element -> aller au premier
-      else if (!e.shiftKey && document.activeElement === last) {
+      } else if (!e.shiftKey && document.activeElement === last) {
         e.preventDefault();
         first.focus();
       }
@@ -41,11 +37,9 @@ export default function ContactModal({ photographerName, onClose }) {
   );
 
   useEffect(() => {
-    // Focus sur le premier champ a l'ouverture
     firstInputRef.current?.focus();
 
     document.addEventListener("keydown", trapFocus);
-    // Empecher le scroll du body
     document.body.style.overflow = "hidden";
 
     return () => {
@@ -84,7 +78,7 @@ export default function ContactModal({ photographerName, onClose }) {
             aria-label="Fermer le formulaire de contact"
             className={styles.closeButton}
           >
-            ✕
+            &#10005;
           </button>
         </header>
 
