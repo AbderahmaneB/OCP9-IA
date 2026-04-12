@@ -1,36 +1,29 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# FishEye
 
-## Getting Started
+Site web accessible pour une plateforme de photographes freelance, permettant de consulter leurs profils et portfolios.
 
-First, run the development server:
+Projet réalisé dans le cadre de la formation Développeur Web d'OpenClassrooms (Projet 9).
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Prérequis
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- [Node.js](https://nodejs.org/) (v18 ou supérieur)
+- npm
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## Installation
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Cloner le dépôt : `git clone https://github.com/Mawabaca/OCP9-IA.git` puis `cd OCP9-IA`
+2. Installer les dépendances : `npm install`
+3. Initialiser la base de données : `npx prisma migrate dev`
+4. Insérer les données de démonstration : `npx prisma db seed`
 
-## Learn More
+## Lancement
 
-To learn more about Next.js, take a look at the following resources:
+Démarrer le serveur de développement : `npm run dev`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Ouvrir [http://localhost:3000](http://localhost:3000) dans le navigateur.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Technologies
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Next.js](https://nextjs.org/) 16
+- [React](https://react.dev/) 19
+- [Prisma](https://www.prisma.io/) (SQLite)
